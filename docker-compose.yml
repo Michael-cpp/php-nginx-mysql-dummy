@@ -20,7 +20,7 @@ services:
       - dummy-network
 
   nginx:
-    image: nginx:1.27-alpine
+    image: nginx:1.30-alpine
     ports:
       - "127.0.0.1:${NGINX_PORT:-8080}:80"
     volumes:
@@ -32,7 +32,7 @@ services:
       - dummy-network
 
   mysql:
-    image: mysql:26.7
+    image: mysql:9.7
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
       MYSQL_DATABASE: ${MYSQL_DATABASE:-dummy}

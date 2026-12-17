@@ -18,8 +18,8 @@ try {
 <head>
     <meta charset="utf-8">
     <title>php-nginx-mysql-dummy</title>
-    <script src="https://code.jquery.com/jquery-3.6.1.min.js"
-            integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ="
+    <script src="https://code.jquery.com/jquery-3.8.0.min.js"
+            integrity="sha256-Qsm+tn0R947bY3ltDZv7B00PwaILR61y/Lf7Dz3Gpv4="
             crossorigin="anonymous"></script>
 </head>
 <body>
